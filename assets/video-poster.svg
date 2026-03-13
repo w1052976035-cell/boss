@@ -1,0 +1,6 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#1F1B18"/>
+  <circle cx="640" cy="360" r="120" fill="#FFF8EC" fill-opacity="0.16"/>
+  <path d="M596 282L746 360L596 438V282Z" fill="#FFF8EC"/>
+  <text x="640" y="576" text-anchor="middle" fill="#FFF8EC" font-family="Segoe UI, Arial, sans-serif" font-size="42">教学卡片 3 视频展示位</text>
+</svg>

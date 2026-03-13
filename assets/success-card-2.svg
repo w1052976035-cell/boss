@@ -1,0 +1,10 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="44" fill="#FFF8EC"/>
+  <rect x="58" y="58" width="844" height="604" rx="36" fill="#FAF2E3"/>
+  <path d="M132 162H828" stroke="#1F1B18" stroke-width="18" stroke-linecap="round"/>
+  <path d="M132 222H598" stroke="#7D736B" stroke-width="18" stroke-linecap="round"/>
+  <rect x="132" y="298" width="696" height="98" rx="28" fill="#FFFFFF"/>
+  <rect x="132" y="426" width="696" height="98" rx="28" fill="#FFFFFF"/>
+  <rect x="132" y="554" width="340" height="46" rx="23" fill="#0D8B6F"/>
+  <text x="132" y="638" fill="#655C54" font-family="Segoe UI, Arial, sans-serif" font-size="30">教学卡片 2 成长复盘图</text>
+</svg>

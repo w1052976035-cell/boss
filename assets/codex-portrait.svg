@@ -1,0 +1,10 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="80" fill="#FFF8EC"/>
+  <circle cx="214" cy="214" r="96" fill="#EF7D57" fill-opacity="0.28"/>
+  <circle cx="472" cy="176" r="88" fill="#0D8B6F" fill-opacity="0.24"/>
+  <path d="M202 382C202 316.83 254.83 264 320 264C385.17 264 438 316.83 438 382V440H202V382Z" fill="#1F1B18"/>
+  <circle cx="320" cy="216" r="92" fill="#1F1B18"/>
+  <path d="M270 216C270 188.386 292.386 166 320 166C347.614 166 370 188.386 370 216V224H270V216Z" fill="#FFF8EC"/>
+  <rect x="188" y="454" width="264" height="36" rx="18" fill="#0D8B6F"/>
+  <text x="320" y="539" text-anchor="middle" fill="#655C54" font-family="Segoe UI, Arial, sans-serif" font-size="34">Codex</text>
+</svg>

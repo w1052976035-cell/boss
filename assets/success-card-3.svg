@@ -1,0 +1,10 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="44" fill="#FFF8EC"/>
+  <rect x="54" y="54" width="852" height="612" rx="36" fill="#EEE0C9"/>
+  <rect x="102" y="112" width="756" height="394" rx="30" fill="#1F1B18"/>
+  <path d="M436 268L600 358L436 448V268Z" fill="#FFF8EC"/>
+  <rect x="102" y="540" width="222" height="54" rx="20" fill="#EF7D57"/>
+  <rect x="346" y="540" width="222" height="54" rx="20" fill="#0D8B6F"/>
+  <rect x="590" y="540" width="268" height="54" rx="20" fill="#FFF8EC"/>
+  <text x="102" y="640" fill="#655C54" font-family="Segoe UI, Arial, sans-serif" font-size="30">教学卡片 3 图片 / 视频成果图</text>
+</svg>

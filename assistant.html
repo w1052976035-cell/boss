@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 问答助手</title>
+    <link rel="stylesheet" href="styles.css?v=151" />
+  </head>
+  <body class="portfolio-page assistant-page">
+    <header class="site-header">
+      <div class="page-shell nav-bar nav-bar-simple">
+        <nav class="nav-links"></nav>
+      </div>
+    </header>
+
+    <main class="page-shell page-main assistant-main">
+      <section class="assistant-minimal-shell assistant-shell" data-reveal>
+        <div class="assistant-minimal-head">
+          <h1 id="assistant-live-title">√3 AI 问答助手</h1>
+          <p class="assistant-minimal-subtitle" id="assistant-status-hint">输入问题后点击发送，或按 Ctrl + Enter。</p>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" aria-live="polite">
+          <article class="message message-assistant">
+            <div class="message-avatar message-avatar-image"><img id="assistant-avatar" src="assets/assistant-avatar.png" alt="头像" /></div>
+            <div class="message-bubble">
+              <p id="assistant-welcome-message">你好，这里已经把我的学习成果和成果展示整理好了。你可以直接问我某一项学习成果意味着什么，也可以查看成果图片和演示视频。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="chat-meta-row assistant-minimal-meta">
+          <p class="meta chat-references" id="references"></p>
+        </div>
+
+        <form class="chat-composer assistant-minimal-composer" id="qa-form">
+          <label class="sr-only" for="question">输入问题</label>
+          <textarea id="question" placeholder=""></textarea>
+          <div class="chat-actions">
+            <button class="button button-primary assistant-send-icon" type="submit" aria-label="发送"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h11"></path><path d="M13 6l6 6-6 6"></path></svg></button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div class="assistant-viewer" id="assistant-viewer" hidden>
+      <button class="assistant-viewer-backdrop" id="assistant-viewer-backdrop" type="button" aria-label="关闭查看"></button>
+      <div class="assistant-viewer-shell" id="assistant-viewer-shell">
+        <button class="assistant-viewer-close" id="assistant-viewer-close" type="button" aria-label="关闭">×</button>
+        <div class="assistant-viewer-copy">
+          <h3 id="assistant-viewer-title"></h3>
+          <p id="assistant-viewer-body"></p>
+        </div>
+        <div class="assistant-viewer-media" id="assistant-viewer-media"></div>
+      </div>
+    </div>
+
+    <script src="site-content-cache.js?v=10"></script>
+    <script src="content.js?v=13"></script>
+    <script src="app.js?v=26"></script>
+    <script src="assistant.js?v=19"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

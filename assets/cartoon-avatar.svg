@@ -1,0 +1,53 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 300) rotate(90) scale(320)">
+      <stop stop-color="#3A296F"/>
+      <stop offset="1" stop-color="#100F1F"/>
+    </radialGradient>
+    <linearGradient id="coat" x1="214" y1="425" x2="520" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1F28"/>
+      <stop offset="1" stop-color="#090C14"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="308" y1="214" x2="437" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C7B7"/>
+      <stop offset="1" stop-color="#D79B8A"/>
+    </linearGradient>
+    <filter id="softShadow" x="96" y="88" width="528" height="548" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="26"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.035 0 0 0 0 0.039 0 0 0 0 0.086 0 0 0 0.42 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <circle cx="360" cy="360" r="360" fill="url(#bgGlow)"/>
+  <circle cx="200" cy="206" r="56" fill="#D8A54C" fill-opacity="0.11"/>
+  <circle cx="522" cy="198" r="42" fill="#F0DFA8" fill-opacity="0.1"/>
+  <path d="M126 474C126 474 188 400 256 380C324 360 420 365 480 390C540 415 590 470 590 470V588H126V474Z" fill="#171427" fill-opacity="0.88"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M236 516C247 460 293 425 356 425C418 425 462 459 480 516L500 608H208L236 516Z" fill="url(#coat)"/>
+    <path d="M298 445C317 434 341 428 363 428C382 428 406 433 424 444L411 505H311L298 445Z" fill="#131722"/>
+    <path d="M396 419C391 459 383 494 360 494C337 494 326 459 323 419H396Z" fill="#D39B89"/>
+    <path d="M282 274C289 221 326 184 376 184C425 184 463 221 464 281L464 342C464 402 419 447 362 447C304 447 261 400 265 339L282 274Z" fill="url(#skin)"/>
+    <path d="M308 308C320 300 336 295 353 295C368 295 384 299 396 308" stroke="#A06160" stroke-width="8" stroke-linecap="round"/>
+    <path d="M315 356C328 367 343 372 360 372C378 372 394 367 406 356" stroke="#A66765" stroke-width="7" stroke-linecap="round"/>
+    <path d="M273 288C299 255 323 244 355 241C391 238 422 248 451 280L467 250C455 191 418 156 360 156C302 156 267 192 255 246L273 288Z" fill="#0B0D14"/>
+    <path d="M255 247C264 207 292 174 333 159C376 144 428 151 458 181C487 210 491 247 484 280C464 255 435 242 392 239C353 236 314 242 276 270L255 247Z" fill="#11131D"/>
+    <path d="M390 170C398 191 394 214 379 232C364 250 342 263 316 271C324 232 346 196 390 170Z" fill="#171A27"/>
+    <path d="M417 182C433 191 444 207 447 228C439 218 431 211 417 205C408 201 398 199 389 198C397 189 406 184 417 182Z" fill="#171A27"/>
+    <path d="M334 304C326 302 318 303 311 307" stroke="#121520" stroke-width="5" stroke-linecap="round"/>
+    <path d="M402 304C394 302 386 303 379 307" stroke="#121520" stroke-width="5" stroke-linecap="round"/>
+    <path d="M452 354C470 357 486 347 490 328C494 307 483 285 462 283L452 354Z" fill="#D09A87"/>
+    <path d="M272 354C254 357 237 347 233 327C229 306 240 285 260 282L272 354Z" fill="#D09A87"/>
+    <path d="M410 380C427 386 447 398 462 420C476 442 480 466 474 493C457 508 437 520 414 527C412 482 406 426 410 380Z" fill="#E2B6A1"/>
+    <path d="M446 431C434 426 420 427 409 433" stroke="#C48C7A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M231 520C243 469 278 440 324 428L354 608H208L231 520Z" fill="#1A1E29"/>
+    <path d="M414 434C446 446 470 474 481 520L500 608H357L379 486C389 459 400 444 414 434Z" fill="#0A0D15"/>
+    <path d="M349 449C347 438 350 423 359 415C368 407 381 405 394 408C382 421 369 435 349 449Z" fill="#E3BAA5"/>
+  </g>
+</svg>

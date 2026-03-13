@@ -1,0 +1,12 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="44" fill="#FFF8EC"/>
+  <circle cx="184" cy="168" r="98" fill="#EF7D57" fill-opacity="0.24"/>
+  <circle cx="758" cy="194" r="110" fill="#0D8B6F" fill-opacity="0.22"/>
+  <rect x="128" y="132" width="704" height="458" rx="42" fill="#F7ECDD"/>
+  <rect x="188" y="214" width="228" height="228" rx="28" fill="#1F1B18"/>
+  <rect x="450" y="214" width="322" height="44" rx="22" fill="#1F1B18"/>
+  <rect x="450" y="286" width="276" height="28" rx="14" fill="#7D736B"/>
+  <rect x="450" y="334" width="244" height="28" rx="14" fill="#A79B90"/>
+  <rect x="450" y="392" width="180" height="48" rx="20" fill="#0D8B6F"/>
+  <text x="190" y="532" fill="#655C54" font-family="Segoe UI, Arial, sans-serif" font-size="30">综合成果封面图</text>
+</svg>
